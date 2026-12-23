@@ -1,0 +1,229 @@
+{
+  "raw_filing_counts": {
+    "2025-09": 173,
+    "2025-10": 3094,
+    "2025-11": 5303,
+    "2025-12": 179,
+    "2026-01": 3077,
+    "2026-02": 6108,
+    "2026-03": 325,
+    "2026-04": 3477,
+    "2026-05": 5914,
+    "2026-06": 234,
+    "2026-07": 3910,
+    "2026-08": 5756
+  },
+  "archives_verified": 4,
+  "quarters": {
+    "2025-12-31": {
+      "rows": 3166590,
+      "value": 63136910047900,
+      "edges": 2266870,
+      "buckets": {
+        "Micro": 1036755,
+        "Small": 985733,
+        "Medium": 755734,
+        "Large": 310560,
+        "Mega": 77808
+      },
+      "summary_seconds": 0.2692455850000215,
+      "neighborhoods": [
+        {
+          "node": [
+            "M",
+            102909
+          ],
+          "relationships": 4329,
+          "seconds": 0.20288992999996935,
+          "cached_seconds": 8.281999953396735e-06
+        },
+        {
+          "node": [
+            "M",
+            2012383
+          ],
+          "relationships": 5274,
+          "seconds": 0.016101881000054163,
+          "cached_seconds": 8.281999953396735e-06
+        },
+        {
+          "node": [
+            "M",
+            93751
+          ],
+          "relationships": 4109,
+          "seconds": 0.009467319000009411,
+          "cached_seconds": 3.614999968704069e-06
+        },
+        {
+          "node": [
+            "S",
+            "67066G104"
+          ],
+          "relationships": 5864,
+          "seconds": 0.022158258999979807,
+          "cached_seconds": 5.347999945115589e-06
+        },
+        {
+          "node": [
+            "S",
+            "594918104"
+          ],
+          "relationships": 6316,
+          "seconds": 0.02005351899993002,
+          "cached_seconds": 4.898000042885542e-06
+        },
+        {
+          "node": [
+            "S",
+            "037833100"
+          ],
+          "relationships": 6116,
+          "seconds": 0.010932491999938065,
+          "cached_seconds": 3.063999997721112e-06
+        }
+      ]
+    },
+    "2026-03-31": {
+      "rows": 3136517,
+      "value": 60740366150880,
+      "edges": 2314950,
+      "buckets": {
+        "Micro": 985895,
+        "Small": 996318,
+        "Medium": 763300,
+        "Large": 313307,
+        "Mega": 77697
+      },
+      "summary_seconds": 0.2861775220000027,
+      "neighborhoods": [
+        {
+          "node": [
+            "M",
+            2012383
+          ],
+          "relationships": 5413,
+          "seconds": 0.20355440499997712,
+          "cached_seconds": 4.36599998465681e-06
+        },
+        {
+          "node": [
+            "M",
+            2100119
+          ],
+          "relationships": 4062,
+          "seconds": 0.008714711000038733,
+          "cached_seconds": 2.8939999765498214e-06
+        },
+        {
+          "node": [
+            "M",
+            93751
+          ],
+          "relationships": 4102,
+          "seconds": 0.008484692000024552,
+          "cached_seconds": 2.5839999580057338e-06
+        },
+        {
+          "node": [
+            "S",
+            "67066G104"
+          ],
+          "relationships": 5868,
+          "seconds": 0.01068877699992754,
+          "cached_seconds": 4.557000011118362e-06
+        },
+        {
+          "node": [
+            "S",
+            "037833100"
+          ],
+          "relationships": 6114,
+          "seconds": 0.011326478999990286,
+          "cached_seconds": 4.276000026948168e-06
+        },
+        {
+          "node": [
+            "S",
+            "594918104"
+          ],
+          "relationships": 6220,
+          "seconds": 0.011575184999969679,
+          "cached_seconds": 4.3159999449926545e-06
+        }
+      ]
+    },
+    "2026-06-30": {
+      "rows": 3299151,
+      "value": 72123788246473,
+      "edges": 2402034,
+      "buckets": {
+        "Micro": 1042314,
+        "Small": 1031597,
+        "Medium": 799757,
+        "Large": 338015,
+        "Mega": 87468
+      },
+      "summary_seconds": 0.2888866250000319,
+      "neighborhoods": [
+        {
+          "node": [
+            "M",
+            2012383
+          ],
+          "relationships": 5455,
+          "seconds": 0.21323958999994375,
+          "cached_seconds": 4.936999971505429e-06
+        },
+        {
+          "node": [
+            "M",
+            2100119
+          ],
+          "relationships": 4092,
+          "seconds": 0.009527781999963736,
+          "cached_seconds": 3.164999952787184e-06
+        },
+        {
+          "node": [
+            "M",
+            93751
+          ],
+          "relationships": 4031,
+          "seconds": 0.009156813999993574,
+          "cached_seconds": 3.0950000109442044e-06
+        },
+        {
+          "node": [
+            "S",
+            "67066G104"
+          ],
+          "relationships": 5960,
+          "seconds": 0.010899748000042564,
+          "cached_seconds": 3.8050000057410216e-06
+        },
+        {
+          "node": [
+            "S",
+            "037833100"
+          ],
+          "relationships": 6112,
+          "seconds": 0.011509318999969764,
+          "cached_seconds": 3.4549999554656097e-06
+        },
+        {
+          "node": [
+            "S",
+            "594918104"
+          ],
+          "relationships": 6215,
+          "seconds": 0.01080871399994976,
+          "cached_seconds": 4.646999968827004e-06
+        }
+      ]
+    }
+  },
+  "daily_prices": 125582,
+  "monthly_price_series": 502,
+  "checks": "passed"
+}

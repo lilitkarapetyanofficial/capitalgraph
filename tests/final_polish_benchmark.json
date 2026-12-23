@@ -1,0 +1,25 @@
+[
+  {
+    "period": "2026-06-30",
+    "records": 3299151,
+    "build_seconds": 5.663442864999979,
+    "avl_search_seconds": 4.078000006302318e-05,
+    "linear_search_seconds": 2.823296191000054,
+    "range_seconds_100_rows": 0.0003579289999606772,
+    "range_count": 2073943,
+    "statistics": {
+      "min": 0,
+      "max": 308301945072,
+      "mean": 21861317.728856,
+      "median": 426787.0
+    },
+    "edges": 2402034,
+    "total_value": 72123788246473,
+    "bfs_seconds": 0.2652010299999574,
+    "bfs_reached": 32221,
+    "crud_seconds": 0.0032709409999824857,
+    "peak_rss_mib": 921.5625,
+    "checks": "passed",
+    "validated_all_nodes": true
+  }
+]

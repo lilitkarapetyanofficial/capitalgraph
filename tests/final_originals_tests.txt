@@ -1,0 +1,35 @@
+test_amendments_and_db (test_expanded.ExpandedTests.test_amendments_and_db) ... Selected filings 3 {'superseded_filings': 2, 'selected_restatement': 1, 'selected_new_holdings': 1, 'selected_initial': 1}
+Reading duplicate.zip
+2026-06-30 {'rows': 3, 'offset': 0, 'total_value': 120, 'managers': 2, 'securities': 1, 'filings': 3, 'skipped': {'options_or_principal': 1}, 'file': '2026-06-30.npz', 'size_bytes': 974}
+ok
+test_bulk_avl (test_expanded.ExpandedTests.test_bulk_avl) ... ok
+test_charts (test_expanded.ExpandedTests.test_charts) ... ok
+test_duplicate_numeric_keys (test_expanded.ExpandedTests.test_duplicate_numeric_keys) ... ok
+test_original_avl (test_expanded.ExpandedTests.test_original_avl) ... ok
+test_random_mutations (test_expanded.ExpandedTests.test_random_mutations) ... ok
+test_monthly_labels_and_allocation (test_final_polish.FinalPolishTests.test_monthly_labels_and_allocation) ... ok
+test_read_only_neighborhoods (test_final_polish.FinalPolishTests.test_read_only_neighborhoods) ... ok
+test_daily_source_month_end (test_market_graph.MarketGraphTests.test_daily_source_month_end) ... ok
+test_mapping_and_charts (test_market_graph.MarketGraphTests.test_mapping_and_charts) ... ok
+test_shared_managers (test_market_graph.MarketGraphTests.test_shared_managers) ... ok
+test_unmatched_history (test_market_graph.MarketGraphTests.test_unmatched_history) ... ok
+test_entity_charts (test_monthly.MonthlyTests.test_entity_charts) ... ok
+test_historical_baseline (test_monthly.MonthlyTests.test_historical_baseline) ... ok
+test_months_and_totals (test_monthly.MonthlyTests.test_months_and_totals) ... ok
+test_greeting_and_change (test_presentation.PresentationTests.test_greeting_and_change) ... ok
+test_guest_and_trends (test_presentation.PresentationTests.test_guest_and_trends) ... ok
+test_rendering_and_allocation (test_presentation.PresentationTests.test_rendering_and_allocation) ... ok
+test_search (test_presentation.PresentationTests.test_search) ... ok
+test_traversal_details (test_presentation.PresentationTests.test_traversal_details) ... ok
+test_welcome_state (test_presentation.PresentationTests.test_welcome_state) ... ok
+test_all_quarter_summaries (test_responsive.ResponsiveTests.test_all_quarter_summaries) ... ok
+test_comparison_and_history (test_responsive.ResponsiveTests.test_comparison_and_history) ... ok
+test_real_security_labels (test_responsive.ResponsiveTests.test_real_security_labels) ... ok
+test_both_query_engines_and_mutations (test_value_bucket.BucketTests.test_both_query_engines_and_mutations) ... ok
+test_boundaries_and_schema (test_value_bucket.BucketTests.test_boundaries_and_schema) ... ok
+test_real_columns_and_count_chart (test_value_bucket.BucketTests.test_real_columns_and_count_chart) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 7.749s
+
+OK

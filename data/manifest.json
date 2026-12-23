@@ -1,0 +1,78 @@
+{
+  "source": "SEC Form 13F public holdings reports, full eligible lines from available archives",
+  "rows": 9602258,
+  "periods": {
+    "2025-12-31": {
+      "rows": 3166590,
+      "offset": 0,
+      "total_value": 63136910047900,
+      "managers": 8900,
+      "securities": 22269,
+      "filings": 8950,
+      "skipped": {
+        "options_or_principal": 134075
+      },
+      "file": "2025-12-31.npz",
+      "size_bytes": 25357502,
+      "edges": 2266870
+    },
+    "2026-03-31": {
+      "rows": 3136517,
+      "offset": 3166590,
+      "total_value": 60740366150880,
+      "managers": 8861,
+      "securities": 22653,
+      "filings": 8911,
+      "skipped": {
+        "options_or_principal": 130000
+      },
+      "file": "2026-03-31.npz",
+      "size_bytes": 25977956,
+      "edges": 2314950
+    },
+    "2026-06-30": {
+      "rows": 3299151,
+      "offset": 6303107,
+      "total_value": 72123788246473,
+      "managers": 8847,
+      "securities": 23390,
+      "filings": 8881,
+      "skipped": {
+        "options_or_principal": 134260,
+        "invalid_or_fractional": 1
+      },
+      "file": "2026-06-30.npz",
+      "size_bytes": 26404361,
+      "edges": 2402034
+    }
+  },
+  "missing_periods": [
+    "2026-09-30"
+  ],
+  "amendments": {
+    "superseded_filings": 454,
+    "selected_initial": 26194,
+    "selected_restatement": 442,
+    "selected_new_holdings": 137
+  },
+  "archives": [
+    {
+      "name": "01dec2025-28feb2026_form13f.zip",
+      "sha256": "ff340fc5dc0bc60539b03c3a97fffa3fe4ab0d728d6507a4aadabb4a888fbe01"
+    },
+    {
+      "name": "01jun2026-31aug2026_form13f.zip",
+      "sha256": "4db97d5652e262de51617971104e06313211de4d092e6bcb5d7bf34ee7efe054"
+    },
+    {
+      "name": "01mar2026-31may2026_form13f.zip",
+      "sha256": "05f4da8f526cd471a387af45661a8cb3bbfaf345d3ec9c2cefd31349aa257e63"
+    },
+    {
+      "name": "01sep2025-30nov2025_form13f.zip",
+      "sha256": "7753ae28988c076baeb30a94656622ff0b3c5f55c90078d9d69fc14ba3d3b682"
+    }
+  ],
+  "sampling": false,
+  "scope": "Whole-share SH entries; excludes put/call options, principal amounts, invalid identifiers/values. Restatements replace earlier filings; additions supplement an available base. Later archive unavailable."
+}
